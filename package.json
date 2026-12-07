@@ -11,6 +11,7 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "preinstall": "node scripts/preinstall-guard.js",
     "prepare": "husky",
     "release": "standard-version",
     "release:patch": "standard-version --release-as patch",

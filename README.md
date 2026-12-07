@@ -4,6 +4,7 @@ Foundation repo for Woof Software DeFi backend projects: tooling (lint, changelo
 
 - **AI instructions:** [agents/AGENTS.md](agents/AGENTS.md) (architecture, structure, patterns) and [agents/CONVENTIONS.md](agents/CONVENTIONS.md) (code style). Root [AGENTS.md](AGENTS.md) points to them.
 - **Using this for a new project:** Copy the `agents/` folder (and optionally `.github/`, `.husky/`, `scripts/`, config files) into the new repo.
+- **Toolchain guard:** `npm ci` runs `scripts/preinstall-guard.js`, which resolves the shared Node.js baseline (falls back to Node.js >= 20 when the manifest endpoint cannot be reached). Override the endpoint with `TOOLCHAIN_MANIFEST_URL`.
 
 ## Cursor / AI context (Morpho docs)
 
